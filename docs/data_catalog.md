@@ -1,8 +1,4 @@
-For a Git repository (such as GitHub, GitLab, or Bitbucket), **Markdown** is the standard format—it renders directly into clean HTML tables inside your `README.md` or documentation files (like `data_catalog.md`).
 
-Click the **Copy** button below and paste it straight into your `.md` file:
-
-```markdown
 ## 1. gold.dim_customers
 
 * **Purpose:** Stores customer details enriched with demographic and geographic data.
@@ -53,6 +49,4 @@ Click the **Copy** button below and paste it straight into your `.md` file:
 | `sales_amount` | INT | The total monetary value of the sale for the line item, in whole currency units (e.g., 25). |
 | `quantity` | INT | The number of units of the product ordered for the line it [truncated in image] (e.g., 1). |
 | `price` | INT | The price per unit of the product for the line item, in whole currency units (e.g., 25). |
-```[cite: 1]
 
-```
